@@ -1,0 +1,10 @@
+﻿  opcvTest.cpp
+F:\opencv\opencv\build\include\opencv2\imgcodecs.hpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“opcvTest.cpp”)
+  
+  正在生成代码
+  1 of 114 functions ( 0.9%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  cv_sub.vcxproj -> F:\mycode\vs2022\cv_sub\x64\Release\cv_sub.exe
